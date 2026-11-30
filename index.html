@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ishikan Dojo · Kendo en Lima</title>
+<meta name="description" content="Ishikan Dojo: clases de kendo en Miraflores y Lince.">
+<meta property="og:title" content="Ishikan Dojo · Kendo en Lima">
+<meta property="og:description" content="Entrena kendo con nosotros en Miraflores y Lince.">
+<meta property="og:image" content="img/kendoka-1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Kaushan+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#f7eddf" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1322" media="(prefers-color-scheme: dark)">
+<script>
+// Aplica el modo que la persona eligió antes (si eligió alguno), sin parpadeo.
+try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}
+</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><img class="logo" src="img/logo.png" width="36" height="36" alt="Logo de Ishikan 意思館"> Ishikan Dojo</a>
+    <nav>
+      <a href="#kendo">Kendo</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="btn sm" href="#contacto">Contacto</a>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Cambiar entre modo claro y oscuro"><span class="moon">☾</span><span class="sun">☀</span></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- PORTADA -->
+  <section id="inicio" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Kendo en Lima · 剣道</p>
+        <h1>Aprende el camino de la espada <span class="hl">con nosotros</span>.</h1>
+        <p class="lead">Somos Ishikan, un dojo de kendo en Lima con sede en Miraflores y Lince. Ven a descubrir el arte marcial de los samurái.</p>
+        <div class="ctas">
+          <a class="btn" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src="img/kendoka-1.webp" width="540" height="1080" alt="Kendoka con armadura caminando después de entrenar">
+      </figure>
+    </div>
+  </section>
+
+  <!-- QUÉ ES EL KENDO -->
+  <section id="kendo" class="band">
+    <div class="wrap">
+      <h2><span class="brush">¿Qué es el kendo?</span></h2>
+      <p class="lead narrow">Es el arte marcial japonés de la espada. Nació de las técnicas de los samurái y hoy se practica con armadura (bogu) y espadas de bambú (shinai). <b>KEN</b> significa espada y <b>DŌ</b> significa camino.</p>
+      <div class="cards three">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Respeto</h3>
+          <p>Cada clase empieza y termina con un saludo. El respeto es una de las bases de toda arte marcial.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Disciplina</h3>
+          <p>Postura, concentración y constancia. Lo que aprendes en el dojo te lo llevas a todo lo demás.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Superación</h3>
+          <p>Cada pieza del bogu te la vas ganando con paciencia y dedicación. El día en que te pones el bogu completo por primera vez es inolvidable.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEDES Y HORARIOS -->
+  <section id="horarios">
+    <div class="wrap">
+      <h2><span class="brush">Sedes y horarios</span></h2>
+      <div class="cards two">
+        <article class="card sede">
+          <h3>Miraflores</h3>
+          <p class="lugar">Gimnasio Intro Club · Hotel Estelar Apartamentos<br>Calle Bellavista 216, Miraflores</p>
+          <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Estelar+Apartamentos+Calle+Bellavista+216+Miraflores+Lima" target="_blank" rel="noopener">Ver en Google Maps →</a>
+          <ul class="horario">
+            <li><span>Lunes</span><b>8:20 – 10:00 pm</b></li>
+            <li><span>Miércoles</span><b>8:20 – 10:00 pm</b></li>
+            <li><span>Viernes</span><b>8:20 – 10:00 pm</b></li>
+          </ul>
+        </article>
+        <article class="card sede">
+          <span class="badge">Nueva sede</span>
+          <h3>Lince</h3>
+          <p class="lugar">Flow Zen Studio<br>Av. Prolongación Iquitos 1540, Lince</p>
+          <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Flow+Zen+Studio+Av+Prolongacion+Iquitos+1540+Lince+Lima" target="_blank" rel="noopener">Ver en Google Maps →</a>
+          <ul class="horario">
+            <li><span>Jueves</span><b>8:00 – 10:00 pm</b></li>
+            <li><span>Sábado</span><b>10:00 am – 12:00 pm</b></li>
+            <li><span>Domingo</span><b>10:00 am – 12:00 pm</b></li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">📍 Escríbenos antes de tu primera clase para que te esperemos.</p>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section id="preguntas" class="band">
+    <div class="wrap">
+      <h2><span class="brush">Preguntas de principiantes</span></h2>
+      <div class="faq">
+        <details open>
+          <summary>¿Necesito equipo para empezar?</summary>
+          <p>No. Para tu primera clase solo necesitas ropa cómoda. El equipo llega poco a poco, a medida que avanzas.</p>
+        </details>
+        <details>
+          <summary>¿Necesito experiencia o estar en forma?</summary>
+          <p>No. Te enseñamos desde cero y cada quien avanza a su ritmo.</p>
+        </details>
+        <details>
+          <summary>¿Hay edad máxima para practicar?</summary>
+          <p>No hay edad máxima. Todos son bienvenidos.</p>
+        </details>
+        <details>
+          <summary>¿Y si no conozco a nadie?</summary>
+          <p>Nadie conocía a nadie al principio. En el dojo te reciben y te explican todo.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- HUMOR DE DOJO -->
+  <section id="humor">
+    <div class="wrap">
+      <h2><span class="brush">La vida en el dojo</span></h2>
+      <p class="lead narrow">Lo último que publicamos en Instagram, por si quieres conocernos un poco antes de venir. Síguenos para no perderte nada.</p>
+      <!-- Publicaciones de Instagram: pega aquí los enlaces de los posts (uno por línea) -->
+      <div class="ig-grid" id="ig-grid"
+        data-posts="
+          https://www.instagram.com/p/DfYN4PxmoQo/
+          https://www.instagram.com/p/De0KsOzEcc-/
+          https://www.instagram.com/p/DflJLiukYgM/
+        "></div>
+      <div class="ctas center">
+        <a class="btn ghost" href="https://www.instagram.com/ishikan.dojo/" target="_blank" rel="noopener">Ver más en Instagram @ishikan.dojo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="cta-final">
+    <div class="wrap">
+      <h2>Tu primera clase es <span class="hl">gratis</span></h2>
+      <p class="lead narrow">Escríbenos, te contamos los detalles y te esperamos en la sede que prefieras.</p>
+      <div class="ctas center">
+        <a class="btn" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost" href="https://www.instagram.com/ishikan.dojo/" target="_blank" rel="noopener">Instagram @ishikan.dojo</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@ishikandojo" target="_blank" rel="noopener">TikTok @ishikandojo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><img class="logo big" src="img/logo.png" width="64" height="64" alt="Logo de Ishikan 意思館"> Ishikan Dojo · Kendo en Miraflores y Lince, Lima</p>
+  </div>
+</footer>
+
+<script>
+// Botón de modo claro/oscuro
+(function(){
+  var btn=document.getElementById('theme-btn'),root=document.documentElement;
+  btn.addEventListener('click',function(){
+    var actual=root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var nuevo=actual==='dark'?'light':'dark';
+    root.dataset.theme=nuevo;
+    try{localStorage.setItem('tema',nuevo);}catch(e){}
+  });
+})();
+</script>
+<script>
+// Arma los posts de Instagram a partir de la lista en data-posts.
+(function(){
+  var grid=document.getElementById('ig-grid');
+  var urls=grid.dataset.posts.split(/\s+/).filter(function(u){return /^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/.test(u)&&u.indexOf('CODIGO')<0;});
+  if(!urls.length){grid.remove();return;}
+  urls.forEach(function(u){
+    var q=document.createElement('blockquote');
+    q.className='instagram-media';
+    q.setAttribute('data-instgrm-permalink',u.replace(/\/?$/,'/')+'?utm_source=ig_embed');
+    q.setAttribute('data-instgrm-version','14');
+    q.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">Ver esta publicación en Instagram</a>';
+    grid.appendChild(q);
+  });
+  var s=document.createElement('script');s.async=true;s.src='https://www.instagram.com/embed.js';document.body.appendChild(s);
+})();
+</script>
+</body>
+</html>
