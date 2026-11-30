@@ -1,0 +1,10 @@
+# Sitio estático: no hay build, Netlify publica la carpeta tal cual.
+[build]
+  publish = "."
+
+# Las imágenes se guardan en caché del navegador por 30 días,
+# así cada visita repetida casi no gasta ancho de banda.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
