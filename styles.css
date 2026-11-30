@@ -104,7 +104,7 @@ h3{font-size:22px;margin-bottom:8px}
 .faq p{margin-top:10px;color:var(--muted)}
 
 /* Publicaciones de Instagram */
-.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:28px;align-items:center}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:28px;align-items:start}
 .ig-grid .instagram-media,.ig-grid iframe{min-width:0!important;width:100%!important;max-width:100%!important;margin:0!important}
 
 /* Cierre */
