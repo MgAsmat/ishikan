@@ -104,7 +104,7 @@ h3{font-size:22px;margin-bottom:8px}
 .faq p{margin-top:10px;color:var(--muted)}
 
 /* Publicaciones de Instagram */
-.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:28px;align-items:start}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:28px;align-items:center}
 .ig-grid .instagram-media,.ig-grid iframe{min-width:0!important;width:100%!important;max-width:100%!important;margin:0!important}
 
 /* Cierre */
@@ -156,3 +156,11 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
   h1{font-size:34px}
   .hero::after{font-size:140px}
 }
+
+/* Contacto institucional (franja antes del pie) */
+.pr-strip{padding:22px 0;border-bottom:1px solid var(--line);background:var(--band)}
+.pr-strip-in{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.pr-links{display:flex;gap:18px;flex-wrap:wrap}
+.pr-links a{font-weight:700;text-decoration:none;color:var(--accent)}
+.pr-links a:hover{text-decoration:underline}
+@media (max-width:760px){.pr-strip-in{flex-direction:column;align-items:flex-start}.pr-links{flex-direction:column;gap:8px}}
