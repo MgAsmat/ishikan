@@ -164,3 +164,13 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
 .pr-links a{font-weight:700;text-decoration:none;color:var(--accent)}
 .pr-links a:hover{text-decoration:underline}
 @media (max-width:760px){.pr-strip-in{flex-direction:column;align-items:flex-start}.pr-links{flex-direction:column;gap:8px}}
+
+/* Banners de la portada (carrusel 4:5) */
+.banner-frame{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#0b1a2e;box-shadow:0 20px 50px var(--shadow)}
+.banner-frame .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.banner-frame .slide.on{opacity:1;visibility:visible}
+.banner-frame img{width:100%;height:100%;display:block;object-fit:contain}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.dots button{width:9px;height:9px;border-radius:99px;border:0;background:var(--line);cursor:pointer;padding:0;transition:width .2s}
+.dots button.on{background:var(--accent);width:22px}
+@media (max-width:760px){.hero-banner{max-width:420px;width:100%;margin:0 auto}}
