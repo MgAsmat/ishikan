@@ -48,9 +48,16 @@ try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.docum
           <a class="btn" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
         </div>
       </div>
-      <figure class="hero-img">
-        <img src="img/kendoka-1.webp" width="540" height="1080" alt="Kendoka con armadura caminando después de entrenar">
-      </figure>
+      <!-- BANNERS (opción C): imágenes verticales 4:5 (1080 × 1350) en img/banners/. Para cambiar un banner, reemplaza el archivo o agrega otro <a class="slide"> -->
+      <div class="hero-banner" data-slider>
+        <div class="banner-frame">
+          <a class="slide on" href="#kendo"><img src="img/banners/comunidad-historias.webp" alt="Un mismo camino. Muchas historias. Conoce Ishikan"></a>
+          <a class="slide" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener"><img src="img/banners/descubre-2.webp" alt="Descubre el kendo. Clase de prueba gratis" loading="lazy"></a>
+          <a class="slide" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener"><img src="img/banners/verano-2027.webp" alt="Verano 2027: no dejes de practicar" loading="lazy"></a>
+          <a class="slide" href="https://wa.me/51931784473?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20kendo" target="_blank" rel="noopener"><img src="img/banners/iniciacion-kendo.webp" alt="Iniciación al kendo: descubre el kendo" loading="lazy"></a>
+        </div>
+        <div class="dots"></div>
+      </div>
     </div>
   </section>
 
@@ -212,6 +219,27 @@ try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.docum
   });
   var s=document.createElement('script');s.async=true;s.src='https://www.instagram.com/embed.js';document.body.appendChild(s);
 })();
+</script>
+<script>
+// Carrusel de banners: cambia cada 6 s, se pausa al pasar el mouse y se maneja con los puntos
+document.querySelectorAll('[data-slider]').forEach(function(sl){
+  var s=sl.querySelectorAll('.slide'),dots=sl.querySelector('.dots'),i=0,t;
+  s.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Banner '+(k+1));if(!k)b.className='on';b.onclick=function(){go(k);reset();};dots.appendChild(b);});
+  var d=dots.querySelectorAll('button');
+  function go(n){s[i].classList.remove('on');d[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');d[i].classList.add('on');}
+  function reset(){clearInterval(t);t=setInterval(function(){go(i+1)},6000);}
+  sl.addEventListener('mouseenter',function(){clearInterval(t)});sl.addEventListener('mouseleave',reset);reset();
+  // Deslizar con el dedo en celular: izquierda = siguiente, derecha = anterior
+  var x0=null,y0=0,swiped=false;
+  sl.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;swiped=false;clearInterval(t);},{passive:true});
+  sl.addEventListener('touchend',function(e){
+    if(x0===null)return;
+    var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){swiped=true;go(dx<0?i+1:i-1);}
+    reset();
+  });
+  sl.addEventListener('click',function(e){if(swiped){e.preventDefault();swiped=false;}},true);
+});
 </script>
 </body>
 </html>
