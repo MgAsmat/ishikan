@@ -229,6 +229,16 @@ document.querySelectorAll('[data-slider]').forEach(function(sl){
   function go(n){s[i].classList.remove('on');d[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');d[i].classList.add('on');}
   function reset(){clearInterval(t);t=setInterval(function(){go(i+1)},6000);}
   sl.addEventListener('mouseenter',function(){clearInterval(t)});sl.addEventListener('mouseleave',reset);reset();
+  // Deslizar con el dedo en celular: izquierda = siguiente, derecha = anterior
+  var x0=null,y0=0,swiped=false;
+  sl.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;swiped=false;clearInterval(t);},{passive:true});
+  sl.addEventListener('touchend',function(e){
+    if(x0===null)return;
+    var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){swiped=true;go(dx<0?i+1:i-1);}
+    reset();
+  });
+  sl.addEventListener('click',function(e){if(swiped){e.preventDefault();swiped=false;}},true);
 });
 </script>
 </body>

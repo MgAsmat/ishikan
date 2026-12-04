@@ -174,3 +174,5 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
 .dots button{width:9px;height:9px;border-radius:99px;border:0;background:var(--line);cursor:pointer;padding:0;transition:width .2s}
 .dots button.on{background:var(--accent);width:22px}
 @media (max-width:760px){.hero-banner{max-width:420px;width:100%;margin:0 auto}}
+.banner-frame{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.banner-frame img{-webkit-user-drag:none;pointer-events:none}
